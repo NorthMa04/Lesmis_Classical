@@ -90,7 +90,7 @@ def wcd_preprocess(W, A, alpha=0.5, beta=0.5):
     B = A @ A
 
     # 二阶结构矩阵
-    Z = 0.5 * A + B
+    Z = 0.5 * A + 2*0.5*B
     np.fill_diagonal(Z, 0.0)
 
     # 邻居集合
